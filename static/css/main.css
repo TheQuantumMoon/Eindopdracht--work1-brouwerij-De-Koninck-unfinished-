@@ -1,13 +1,16 @@
 :root {
-  --var: 0;
+  --white: hsl(0, 0%, 100%);
+  --red: hsl(3, 79%, 49%);
 }
 /*BASE************************************************************************************/
 body {
-  max-width: 375px;
+  /* max-width: 375px;
   border: 1px solid black;
-  margin-inline: auto;
+  margin-inline: auto; */
+  background-color: gray;
 
   font-family: "Cabin", Arial, Helvetica, sans-serif;
+  font-weight: 400;
 }
 h1 {
   font-family: "Bebas Neue", Arial, Helvetica, sans-serif;
@@ -16,7 +19,140 @@ h2 {
   font-family: "Hepta Slab", "Times New Roman", Times, serif;
 }
 
+a {
+  text-decoration: none;
+  color: initial;
+}
+
+ul,
+ol {
+  padding: 0;
+}
+
+li {
+  list-style: none;
+}
+
+/*HEADER************************************************************************************/
+.page-header {
+  display: flex;
+  flex-direction: column;
+  padding: 1.25rem 0.75rem 0;
+  /************************************************************/
+  & .top {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.2rem;
+  }
+  & .visit-brewery {
+    max-width: 9rem;
+    font-size: 0.6875rem;
+    color: var(--white);
+  }
+  & .tickets {
+    display: none;
+    color: inherit;
+    text-decoration: underline;
+  }
+  & .hamburger-menu {
+    display: flex;
+    gap: 1rem;
+    padding: 0.8rem;
+    font-family: "Bebas Neue", Arial, Helvetica, sans-serif;
+    background-color: var(--white);
+  }
+  /************************************************************/
+  & .bottom {
+    display: flex;
+    gap: 0.1rem;
+  }
+  & .logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex-grow: 1;
+    gap: 0.5rem;
+    padding: 1rem;
+    background-color: var(--white);
+    color: var(--red);
+    text-transform: uppercase;
+    text-align: center;
+  }
+  & .p-bieren {
+    font-family: "Cabin", Arial, Helvetica, sans-serif;
+    font-size: 0.87044rem;
+    letter-spacing: 0.5625rem;
+  }
+  & .p-stadsbrouwerij {
+    font-family: "Hepta Slab", "Times New Roman", Times, serif;
+    font-size: 0.5375rem;
+    letter-spacing: 0.05388rem;
+  }
+  /************************************************************/
+  & .nav {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 0.1rem;
+  }
+  & .nav-primary {
+    display: flex;
+    flex: 3 0 0;
+    font-family: "Bebas Neue", Arial, Helvetica, sans-serif;
+    font-size: 1.125rem;
+    gap: 0.1rem;
+  }
+  & .nav-secondary {
+    display: flex;
+    flex: 2 0 0;
+    font-family: "Cabin", Arial, Helvetica, sans-serif;
+    font-size: 0.84375rem;
+    font-weight: 700;
+    & li:last-child {
+      background-color: var(--red);
+    }
+  }
+  & .nav-element {
+    display: flex;
+    flex: 1 0 0;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--white);
+  }
+  & .nav-element-selected::after {
+    content: "";
+  }
+  @media (800px < width) {
+    & .visit-brewery {
+      max-width: initial;
+      font-weight: 700;
+    }
+    & .tickets {
+      display: inline;
+    }
+    & .logo {
+      max-width: 16.5rem;
+    }
+  }
+}
+.discover {
+}
+
+/*MAIN************************************************************************************/
+
 /*RETOUCH************************************************************************************/
+/* 375px -> 1440px */
+@media (width <= 800px) {
+  .desktop {
+    display: none !important;
+  }
+}
+@media (800px < width) {
+  .mobile {
+    display: none !important;
+  }
+}
 .none {
   display: none;
 }
