@@ -1,45 +1,57 @@
 # @work1 - Project 2: Brouwerij De Koninck
 
-## Door Arnout Hennion - [link github pages](https://github.com/pgm-2526-atwork-1/project-2-TheQuantumMoonpgm-2526-atwork-1.github.io)
+## Door Arnout Hennion - [link github pages](https://pgm-2526-atwork-1.github.io/project-2-TheQuantumMoon/)
 
 ### Todo
 
-Html
-[ ] Homepagina
-[ ] Bieren overzicht pagina
-[ ] Bier detail pagina: Bolleke
-[ ] Kalender pagina
+#### README
 
-CSS Mobile
-[ ] Homepagina
-[ ] Bieren overzicht pagina
-[ ] Bier detail pagina: Bolleke
-[ ] Kalender pagina
+- [x] ToDo lijst maken
 
-CSS Desktop
-[ ] Homepagina
-[ ] Bieren overzicht pagina
-[ ] Bier detail pagina: Bolleke
-[ ] Kalender pagina
+#### Html
 
-JS
-[ ] Events pagina
+- [ ] Homepagina
+- [ ] Bieren overzicht pagina
+- [ ] Bier detail pagina: Bolleke
+- [ ] Kalender pagina
+
+#### CSS Mobile
+
+- [ ] Homepagina
+- [ ] Bieren overzicht pagina
+- [ ] Bier detail pagina: Bolleke
+- [ ] Kalender pagina
+
+#### CSS Desktop
+
+- [ ] Homepagina
+- [ ] Bieren overzicht pagina
+- [ ] Bier detail pagina: Bolleke
+- [ ] Kalender pagina
+
+#### JS
+
+- [ ] Events pagina
 
 ### Nice to have
 
-Html
-[ ] Wild Jo
-[ ] Contactpagina
+#### Html
 
-CSS Mobile
-[ ] Extra transities en effecten
-[ ] Wild Jo
-[ ] Contactpagina
+- [ ] Wild Jo
+- [ ] Contactpagina
 
-CSS Desktop
-[ ] Extra transities en effecten
-[ ] Wild Jo
-[ ] Contactpagina
+#### CSS Mobile
 
-JS
-[ ] Extra features
+- [ ] Extra transities en effecten
+- [ ] Wild Jo
+- [ ] Contactpagina
+
+#### CSS Desktop
+
+- [ ] Extra transities en effecten
+- [ ] Wild Jo
+- [ ] Contactpagina
+
+#### JS
+
+- [ ] Extra features
