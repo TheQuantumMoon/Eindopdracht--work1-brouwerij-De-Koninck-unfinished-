@@ -8,7 +8,7 @@
 
 - [x] ToDo lijst maken
 
-#### Html
+#### HTML
 
 - [ ] Homepagina
 - [ ] Bieren overzicht pagina
@@ -35,7 +35,7 @@
 
 ### Nice to have
 
-#### Html
+#### HTML
 
 - [ ] Wild Jo
 - [ ] Contactpagina
