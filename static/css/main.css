@@ -38,6 +38,10 @@ li {
   display: flex;
   flex-direction: column;
   padding: 1.25rem 0.75rem 0;
+  margin-inline: auto;
+  max-width: 75rem;
+
+  margin-bottom: 5rem;
   /************************************************************/
   & .top {
     display: flex;
@@ -111,6 +115,9 @@ li {
     font-weight: 700;
     & li:last-child {
       background-color: var(--red);
+      & a {
+        color: var(--white);
+      }
     }
   }
   & .nav-element {
@@ -119,10 +126,31 @@ li {
     align-items: center;
     justify-content: center;
     background-color: var(--white);
+    position: relative;
+    &.selected::before {
+      content: "";
+      position: absolute;
+      width: 1.5rem;
+      aspect-ratio: 1/1;
+      background-color: var(--white);
+      bottom: 0;
+      z-index: 2;
+      clip-path: polygon(50% 50%, 10% 0, 90% 0);
+      transform: translateY(100%);
+    }
+    &.selected::after {
+      content: "";
+      position: absolute;
+      width: 1.5rem;
+      aspect-ratio: 1/1;
+      background-color: gray;
+      bottom: 0;
+      z-index: 1;
+      clip-path: polygon(50% 60%, 0 0, 100% 0);
+      transform: translateY(100%);
+    }
   }
-  & .nav-element-selected::after {
-    content: "";
-  }
+
   @media (800px < width) {
     & .visit-brewery {
       max-width: initial;
@@ -136,10 +164,20 @@ li {
     }
   }
 }
-.discover {
-}
-
 /*MAIN************************************************************************************/
+
+/*FOOTER************************************************************************************/
+.page-footer {
+  background-color: var(--red);
+  position: relative;
+
+  &::before {
+    content: url(/app/static/images/page-footer/BottleCap.svg);
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%) translateY(-50%);
+  }
+}
 
 /*RETOUCH************************************************************************************/
 /* 375px -> 1440px */
