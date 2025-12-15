@@ -16,7 +16,38 @@ h1 {
   font-family: "Bebas Neue", Arial, Helvetica, sans-serif;
 }
 h2 {
-  font-family: "Hepta Slab", "Times New Roman", Times, serif;
+  color: var(--white);
+  text-align: center;
+  font-family: "Bebas Neue";
+  font-size: 3rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 3rem;
+  letter-spacing: 0.1875rem;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.hepta-slab {
+  color: #000;
+  font-family: "Hepta Slab";
+  font-size: 1rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: 0.22225rem;
+  text-transform: uppercase;
+}
+
+.bebas-neue {
+  color: #000;
+  font-family: "Bebas Neue";
+  font-size: 1.3125rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: 0.15444rem;
+  text-transform: uppercase;
 }
 
 a {
@@ -176,6 +207,41 @@ li {
     position: absolute;
     left: 50%;
     transform: translateX(-50%) translateY(-50%);
+  }
+
+  & > * {
+    border-bottom: 0.1rem solid black;
+  }
+
+  & .underlined {
+    text-decoration: underline;
+    text-underline-offset: 1rem;
+  }
+
+  & .experience {
+    padding-block: 9rem 3rem;
+    text-align: center;
+  }
+  & .discover {
+    padding-block: 2rem 3rem;
+    text-align: center;
+  }
+  & .book {
+    padding-block: 2rem 3rem;
+    text-align: center;
+  }
+  & .map {
+    background-image: url(/app/static/images/page-footer/Map.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 18rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  & .contact {
+    padding-block: 2rem 3rem;
+    text-align: center;
   }
 }
 
