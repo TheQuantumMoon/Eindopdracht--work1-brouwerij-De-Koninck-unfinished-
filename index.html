@@ -21,7 +21,7 @@
 <body>
     <h1 class="none">Bieren de Koninck</h1>
     <header class="page-header">
-        <section class="top">
+        <div class="top">
             <p class="visit-brewery">
                 <b>Bezoek de brouwerij vandaag</b>
                 tot 18u - inkom voor 16u30 <a class="tickets" href="#">Tickets</a>
@@ -32,16 +32,16 @@
                 <img src="static/images/page-header/hamburger-menu.svg" width="27px" alt="Hamburger menu">
             </nav>
 
-        </section> <!--top-->
+        </div> <!--top-->
 
-        <section class="bottom">
+        <nav class="bottom">
             <div class="logo">
                 <p class="p-bieren">Bieren</p>
                 <img src="static/images/page-header/De_Koninck.svg" width="200px" alt="Logo De Koninck">
                 <p class="p-stadsbrouwerij">Antwerpse stadsbrouwerij sinds 1833</p>
             </div>
 
-            <nav class="nav desktop">
+            <div class="nav desktop">
                 <ul class="nav-primary">
                     <li class="nav-element selected"><a href="">Stadsbrouwerij</a></li>
                     <li class="nav-element"><a href="">Bieren</a></li>
@@ -57,9 +57,9 @@
                     <li class="nav-element"><a href="">Vacatures</a></li>
                     <li class="nav-element"><a href="">Tickets</a></li>
                 </ul>
-            </nav>
+            </div>
 
-        </section> <!--bottom-->
+        </nav> <!--bottom-->
 
     </header>
 
@@ -90,12 +90,13 @@
         </section> <!--book-->
 
         <section class="map">
+            <h2 class="none">Kaart</h2>
             <img src="static/images/page-footer/MapPointer.svg" alt="Map pointer">
         </section> <!--map-->
 
         <section class="contact">
             <h2>Stadsbrouwerij De Koninck</h2>
-            <p>Bezoek de brouwerij vandaag tot 18u (inkom voor 16u30)</p><br>
+            <p class="white">Bezoek de brouwerij vandaag tot 18u (inkom voor 16u30)</p><br>
             <p class="hepta-slab">Mechelsesteenweg 29<br>
                 2018 Antwerpen<br>
                 +32 3 866 96 90</p><br>
@@ -106,15 +107,61 @@
             </ul>
         </section> <!--contact-->
 
-        <section class="newsletter"></section> <!--newsletter-->
+        <section class="newsletter">
+            <form action="">
+                <label class="none" for="mail">E-mail</label><br>
+                <input id="mail" type="text" placeholder="Jouw e-mailadres"><br>
+                <button class="underlined">Inschrijven</button>
+            </form>
+        </section> <!--newsletter-->
 
-        <section class="page-map-1"></section> <!--page-map-1-->
+        <section class="page-map-1">
+            <h2>Stadsbrouwerij</h2>
+            <ul>
+                <li><a href="#">Interactieve tour</a></li>
+                <li><a href="#">Events</a></li>
+                <li><a href="#">Tastings</a></li>
+                <li><a href="#">Ambachten</a></li>
+                <li><a href="#">Bars & restaurants</a></li>
+                <li><a href="#">Shop</a></li>
+            </ul>
+        </section> <!--page-map-1-->
 
-        <section class="page-map-2"></section> <!--page-map-2-->
+        <section class="page-map-2">
+            <h2>Nieuws</h2>
+            <h2>Contact</h2>
+            <h2>Bieren</h2>
+            <ul>
+                <li><a href="#">Triple D'anvers</a></li>
+                <li><a href="#">Bolleke</a></li>
+                <li><a href="#">Wild Jo</a></li>
+                <li><a href="#">Speciallekes</a></li>
+            </ul>
+        </section> <!--page-map-2-->
 
-        <section class="page-map-3"></section> <!--page-map-3-->
+        <section class="page-map-3">
+            <h2>Shops/Bars/Resto's</h2>
+            <ul>
+                <li><a href="#">De Koninck Bars</a></li>
+                <li><a href="#">De Koninck Shop</a></li>
+                <li><a href="#">Only Cheese</a></li>
+                <li><a href="#">The Butcher's Store</a></li>
+                <li><a href="#">The Bakery</a></li>
+                <li><a href="#">Jitsk Chocolates</a></li>
+                <li><a href="#">The Butcher's Son</a></li>
+                <li><a href="#">Black Smoke</a></li>
+                <li><a href="#">Minestrone culinaire workshops</a></li>
+                <li><a href="#">VelodomE</a></li>
+                <li><a href="#">Brasserie De Pelgrim</a></li>
+                <li><a href="#">Afspanning De Hand</a></li>
+            </ul> <br>
 
-        <section class="copyright"></section> <!--copyright-->
+            <p class="hepta-slab center">Bier met liefde gebrouwen, drink je met verstand</p>
+        </section> <!--page-map-3-->
+
+        <section class="copyright">
+            <img src="static/images/page-header/De_Koninck.svg" alt="">
+        </section> <!--copyright-->
 
     </footer>
 
