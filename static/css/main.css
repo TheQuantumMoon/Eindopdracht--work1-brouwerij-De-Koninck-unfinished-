@@ -240,6 +240,38 @@ li {
     font-size: 1.75rem;
     letter-spacing: 0.38888rem;
   }
+  & .tickets {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    bottom: 1.5rem;
+    right: 0.7rem;
+  }
+  & .text {
+    position: relative;
+    left: 2.8rem;
+    background-color: white;
+    padding: 1.1rem 4.1rem 1.1rem 1.3rem;
+  }
+  & .image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 5.6rem;
+    aspect-ratio: 1/1;
+    background-color: var(--red);
+    border-radius: 50%;
+    z-index: 1;
+  }
+  & .socials {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.6rem;
+    left: 1.6rem;
+    bottom: 6.4rem;
+  }
   @media (800px < width) {
     & .container {
       flex-direction: row;
@@ -417,6 +449,9 @@ li {
 }
 .none {
   display: none;
+}
+.contents {
+  display: contents;
 }
 .hepta-slab-uniquifier {
   font-family: "Hepta Slab", "Times New Roman", Times, serif;
