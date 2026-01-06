@@ -1,90 +1,5 @@
-:root {
-  --white: hsl(0, 0%, 100%);
-  --red: hsl(3, 79%, 49%);
-  --arrow-position: 12.5cqw; /*Positie 1 van de 4 -> 12.5cqw, 37.5cqw, 62.5cqw en 87.5cqw */
-}
-/*BASE************************************************************************************/
-body {
-  background-color: gray;
-  font-family: "Cabin", Arial, Helvetica, sans-serif;
-  font-weight: 400;
-  paint-order: stroke fill;
-}
-h1 {
-  font-family: "Bebas Neue", Arial, Helvetica, sans-serif;
-}
-h2 {
-  color: var(--white);
-  font-family: "Bebas Neue";
-  font-size: 3rem;
-  font-style: normal;
-  font-weight: 400;
-  line-height: 3rem;
-  letter-spacing: 0.1875rem;
-  text-transform: uppercase;
-  margin-bottom: 1rem;
-}
-
-.hepta-slab {
-  color: #000;
-  font-family: "Hepta Slab";
-  font-size: 1rem;
-  font-style: normal;
-  font-weight: 400;
-  line-height: normal;
-  letter-spacing: 0.22225rem;
-  text-transform: uppercase;
-}
-
-.bebas-neue {
-  color: #000;
-  font-family: "Bebas Neue";
-  font-size: 1.3125rem;
-  font-style: normal;
-  font-weight: 400;
-  line-height: normal;
-  letter-spacing: 0.15444rem;
-  text-transform: uppercase;
-}
-
-.cabin {
-  color: #000;
-  font-family: Cabin;
-  font-size: 0.8125rem;
-  font-style: normal;
-  font-weight: 700;
-  line-height: normal;
-  letter-spacing: 0.08125rem;
-  text-transform: uppercase;
-}
-
-.permanent-marker {
-  color: #000;
-  font-family: "Permanent Marker";
-  text-align: center;
-  font-size: 1.5rem;
-  font-style: normal;
-  font-weight: 400;
-  line-height: 1.5275rem;
-  letter-spacing: -0.0395rem;
-}
-
-button {
-  background-color: transparent;
-  border: none;
-}
-a {
-  text-decoration: none;
-  color: initial;
-}
-ul,
-ol {
-  padding: 0;
-}
-li {
-  list-style: none;
-}
 /*MAIN************************************************************************************/
+/*background-video************************************************************************************/
 .background-video {
   position: relative;
   display: flex;
@@ -163,7 +78,7 @@ li {
     }
   }
 }
-
+/*discover-beers************************************************************************************/
 .discover-beers {
   padding-bottom: 10rem;
   background-color: black;
@@ -393,9 +308,10 @@ li {
     }
   }
 }
+/*events************************************************************************************/
 .events {
   background-color: green;
-
+  /************************************************************/
   & a {
     color: white;
     text-align: center;
@@ -408,41 +324,50 @@ li {
     text-transform: uppercase;
     text-decoration: underline;
     text-underline-offset: 0.3rem;
+    display: block;
   }
-
+  /************************************************************/
   & > * {
     width: 100vw;
+  }
+  & .small {
+    display: flex;
+    flex-direction: column;
     aspect-ratio: 1/2;
   }
-
+  & .large {
+    aspect-ratio: 1/2;
+  }
+  /************************************************************/
   & .image {
+    position: relative;
     width: 100%;
     aspect-ratio: 1/1;
-    object-fit: cover;
+    background-size: cover;
   }
-
+  /************************************************************/
   & .text {
     display: flex;
     flex-direction: column;
-    gap: 1.25rem;
+    justify-content: space-between;
+    padding: 0 4.5rem 4rem;
+    gap: 1rem;
     width: 100%;
     aspect-ratio: 1/1;
     text-align: center;
+    background-size: cover;
   }
 
   & .container {
     width: 100%;
     display: flex;
     justify-content: center;
+    gap: 0.5rem;
   }
-
   & .date {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
     background-color: white;
     width: 4.5rem;
-    aspect-ratio: 1/1;
+    height: 4.5rem;
   }
   & .month {
     color: var(--red);
@@ -463,63 +388,113 @@ li {
     line-height: normal;
     text-transform: uppercase;
   }
-
+  /************************************************************/
+  & .instagram {
+    position: absolute;
+    inset: 1rem;
+  }
+  & .image-text {
+    position: relative;
+    top: calc(100% - 1em - 3.5rem);
+    text-align: center;
+    color: white;
+  }
+  & .tag {
+    position: absolute;
+    inset: 50%;
+    transform: translateX(-50%);
+  }
+  & .tag-text {
+    position: absolute;
+    inset: 50%;
+    transform: translateX(-50%);
+    font-size: 0.75rem;
+  }
+  /************************************************************/
   & .afterwork {
-    background-color: red;
+    background-color: var(--red);
     & .image {
       background-image: url(../images/events/afterwork.png);
     }
+    & .tag {
+      inset: calc(50% - 5rem) calc(50% + 4rem);
+    }
+    & .tag-text {
+      inset: calc(50% - 4.92rem) calc(50% + 1.8rem);
+    }
   }
+
+  /************************************************************/
   & .market {
+    display: grid;
+    gap: 4rem;
     background-color: yellow;
+    background-image: url(../images/events/market.jpg);
+    background-size: cover;
+    padding: 4.5rem 2rem;
+    & .hepta-slab {
+      color: white;
+      text-align: center;
+      line-height: 1.625rem;
+    }
   }
+  & .wild-jos {
+    width: 100%;
+  }
+  /************************************************************/
   & .disco {
-    background-color: blueviolet;
+    background-color: var(--red);
+    & .image {
+      background-image: url(../images/events/disco-image.png);
+    }
+    & .tag-text {
+      inset: calc(50% + 0.15rem) calc(50% - 0.7rem);
+    }
+    & .text {
+      background-image: url(../images/events/disco-text.png);
+      color: white;
+    }
+    & .hepta-slab {
+      color: white;
+    }
   }
+  /************************************************************/
   & .tour {
     background-color: blue;
   }
+  /************************************************************/
   & .tapped {
-    background-color: blanchedalmond;
+    & .image {
+      background-image: url(../images/events/getapt.png);
+    }
+    & .text {
+      background-color: var(--red);
+      padding-top: 4rem;
+      position: relative;
+      &::before {
+        content: "";
+        display: block;
+        width: 2.2rem;
+        aspect-ratio: 1/1;
+        background-color: var(--red);
+        position: absolute;
+        left: 50%;
+        top: 0;
+        transform: rotate(45deg) translate(-50%);
+      }
+    }
   }
+  & .description {
+    color: white;
+  }
+  /************************************************************/
   & .join {
     background-color: aqua;
   }
-}
-
-/*RETOUCH************************************************************************************/
-/* 375px -> 1440px */
-@media (width <= 800px) {
-  & .desktop {
-    display: none !important;
-  }
-}
-@media (800px < width) {
-  & .mobile {
-    display: none !important;
-  }
-}
-.white {
-  color: white;
-}
-.center {
-  text-align: center;
-}
-.none {
-  display: none;
-}
-.contents {
-  display: contents;
-}
-.hepta-slab-uniquifier {
-  font-family: "Hepta Slab", "Times New Roman", Times, serif;
-}
-.cabin-uniquifier {
-  font-family: "Cabin", Arial, Helvetica, sans-serif;
-}
-.permanent-marker-regular {
-  font-family: "Permanent Marker", cursive;
-}
-.bebas-neue-regular {
-  font-family: "Bebas Neue", Arial, Helvetica, sans-serif;
+  /* @media (580px <= width) {
+    & .small {
+      flex-direction: row;
+      aspect-ratio: 1/1;
+    }
+  } */
 }

@@ -75,6 +75,9 @@
     background-color: var(--white);
     position: relative;
     text-align: center;
+    &:hover {
+      text-decoration: underline;
+    }
   }
   & .nav-primary {
     display: flex;
