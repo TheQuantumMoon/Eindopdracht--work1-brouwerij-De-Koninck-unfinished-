@@ -1,0 +1,158 @@
+/*FOOTER************************************************************************************/
+.page-footer {
+  background-color: var(--red);
+  position: relative;
+  &::before {
+    content: url(../images/page-footer/BottleCap.svg);
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%) translateY(-50%);
+  }
+}
+.page-footer-container {
+  max-width: 75rem;
+  margin-inline: auto;
+
+  & > *:not(:last-of-type) {
+    border-bottom: 0.1rem solid black;
+    padding-inline: 1.3rem;
+  }
+  & a {
+    color: #000;
+    font-family: Cabin;
+    font-size: 0.875rem;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 1.875rem;
+    letter-spacing: 0.08438rem;
+    text-transform: uppercase;
+  }
+  & .underlined {
+    text-decoration: underline;
+    text-underline-offset: 1rem;
+
+    color: #000;
+    font-family: "Bebas Neue";
+    font-size: 1.3125rem;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: 0.15444rem;
+    text-transform: uppercase;
+  }
+  /************************************************************/
+  & .experience {
+    padding-block: 9rem 3rem;
+    text-align: center;
+    grid-area: experience;
+  }
+  /************************************************************/
+  & .discover {
+    padding-block: 2rem 3rem;
+    text-align: center;
+    grid-area: discover;
+  }
+  /************************************************************/
+  & .book {
+    padding-block: 2rem 3rem;
+    text-align: center;
+    grid-area: book;
+  }
+  /************************************************************/
+  & .map {
+    background-image: url(../images/page-footer/Map.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 18rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    grid-area: map;
+  }
+  /************************************************************/
+  & .contact {
+    padding-block: 2rem 1.5rem;
+    text-align: center;
+    grid-area: contact;
+  }
+  /************************************************************/
+  & .newsletter {
+    padding-block: 1.5rem;
+    text-align: center;
+    grid-area: newsletter;
+  }
+  & input {
+    margin-bottom: 0.5rem;
+    background-color: var(--red);
+    border: 1px solid #bf1f17;
+    width: 100%;
+    color: white;
+    padding: 1.4rem;
+    &::placeholder {
+      color: white;
+      font-family: Cabin;
+      font-size: 0.84375rem;
+      font-weight: 700;
+      letter-spacing: 0.08438rem;
+      text-transform: uppercase;
+    }
+  }
+  /************************************************************/
+  & .page-map-1 {
+    padding-block: 2rem 3rem;
+    grid-area: page-map-1;
+  }
+  /************************************************************/
+  & .page-map-2 {
+    padding-block: 2rem 3rem;
+    grid-area: page-map-2;
+  }
+  /************************************************************/
+  & .page-map-3 {
+    padding-block: 2rem 3rem;
+    grid-area: page-map-3;
+  }
+  /************************************************************/
+  & .copyright {
+    padding-top: 2rem;
+    position: relative;
+    text-align: center;
+    grid-area: copyright;
+  }
+  & .socials {
+    display: flex;
+    gap: 2rem;
+    height: 1.2rem;
+    justify-content: center;
+  }
+  & .icon {
+    height: 100%;
+  }
+  & .logo {
+    position: relative;
+    bottom: 0;
+    width: 100%;
+  }
+  /************************************************************/
+  @media (800px < width) {
+    & {
+      display: grid;
+      padding-top: 5rem;
+      grid-template-columns: repeat(6, 1fr);
+      grid-template-rows: 14rem 18rem 7rem 29rem 1fr;
+      grid-template-areas:
+        "experience experience discover discover book book"
+        "map map map contact contact contact"
+        "newsletter newsletter newsletter newsletter newsletter newsletter"
+        "page-map-1 page-map-1 page-map-2 page-map-2 page-map-3 page-map-3"
+        "copyright copyright copyright copyright copyright copyright";
+    }
+    & > :is(*, #helper) {
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+  }
+}
