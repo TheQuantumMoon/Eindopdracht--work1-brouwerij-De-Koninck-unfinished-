@@ -1,0 +1,115 @@
+/*Vars***************************************************************/
+:root {
+  --white: white;
+  --red: hsl(3, 79%, 49%);
+}
+/*Base***************************************************************/
+body {
+  background-color: antiquewhite;
+}
+a {
+  color: unset;
+  text-decoration: unset;
+}
+button {
+  background-color: unset;
+  border: unset;
+}
+ul,
+ol {
+  list-style: none;
+  padding: 0;
+}
+li {
+  padding: 0;
+}
+/*Fonts***************************************************************/
+.cabin {
+  font-family: "Cabin", sans-serif;
+  &.extra-small {
+    font-weight: 400;
+    font-size: 0.6875rem;
+    line-height: 0.9375rem;
+    letter-spacing: 0.01275rem;
+  }
+  &.small {
+    font-size: 0.84375rem;
+    font-weight: 700;
+    letter-spacing: 0.08438rem;
+  }
+  /*-----------------------------------------------------*/
+  &.center {
+    text-align: center;
+  }
+  &.balance {
+    text-wrap: balance;
+  }
+  &.uppercase {
+    text-transform: uppercase;
+  }
+  /*-----------------------------------------------------*/
+  & b {
+    font-weight: 700;
+  }
+}
+.bebas {
+  font-family: "Bebas Neue", sans-serif;
+  &.small {
+    font-size: 1rem;
+    font-weight: 400;
+    letter-spacing: 0.11763rem;
+  }
+  &.medium {
+    font-size: 1.125rem;
+    font-weight: 400;
+    letter-spacing: 0.13238rem;
+  }
+  /*-----------------------------------------------------*/
+  &.center {
+    text-align: center;
+  }
+  &.balance {
+    text-wrap: balance;
+  }
+  &.uppercase {
+    text-transform: uppercase;
+  }
+  /*-----------------------------------------------------*/
+}
+.hepta {
+  font-family: "Hepta Slab", sans-serif;
+  &.extra-small {
+    font-size: 0.46875rem;
+    font-weight: 400;
+    letter-spacing: 0.06013rem;
+  }
+  /*-----------------------------------------------------*/
+  &.center {
+    text-align: center;
+  }
+  &.balance {
+    text-wrap: balance;
+  }
+  &.uppercase {
+    text-transform: uppercase;
+  }
+  /*-----------------------------------------------------*/
+  &.red {
+    color: var(--red);
+  }
+}
+/*Retouch***************************************************************/
+.contents {
+  display: contents;
+}
+/*Response media queries***************************************************************/
+@media (width < 900px) {
+  .desktop {
+    display: none !important;
+  }
+}
+@media (width >= 900px) {
+  .mobile {
+    display: none !important;
+  }
+}
