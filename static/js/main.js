@@ -39,6 +39,10 @@ if (!localStorage.getItem("18+")) {
   });
 }
 
+/**
+ * Puts eventListeners on the language selection buttons of the modals,
+ * witch makes it possible to cycle between the 3 languages
+ */
 for (const $languageSelectionBtn of $languageSelectionBtns) {
   $languageSelectionBtn.addEventListener("click", (e) => {
     const index = String($languageSelectionBtn.dataset.position);
@@ -73,7 +77,7 @@ for (const $languageSelectionBtn of $languageSelectionBtns) {
 
 /**
  * Puts eventListeners on the buttons of the primary page navbar,
- * witch makes it possible to cycle tot secondary menus +animation triangle
+ * witch makes it possible to cycle to secondary menus +animation triangle
  */
 for (const $navItemBtn of $navItemBtns) {
   $navItemBtn.addEventListener("click", (e) => {

@@ -5,6 +5,9 @@
   --red: hsl(3, 79%, 49%);
 }
 /*Base***************************************************************/
+html {
+  paint-order: stroke fill;
+}
 body {
   background-color: antiquewhite;
 }
@@ -75,6 +78,11 @@ li {
     letter-spacing: 0.15444rem;
     font-weight: 400;
   }
+  &.large {
+    font-size: 1.75rem;
+    font-weight: 400;
+    letter-spacing: 0.38888rem;
+  }
   &.very-large {
     font-size: 4.5rem;
     font-weight: 400;
@@ -94,7 +102,6 @@ li {
   &.white {
     color: var(--white);
   }
-  /*-----------------------------------------------------*/
 }
 .hepta {
   font-family: "Hepta Slab", sans-serif;
@@ -107,6 +114,11 @@ li {
     font-size: 0.875rem;
     font-weight: 400;
     letter-spacing: 0.10938rem;
+  }
+  &.medium {
+    font-size: 1rem;
+    font-weight: 400;
+    letter-spacing: 0.22225rem;
   }
   /*-----------------------------------------------------*/
   &.center {
@@ -121,6 +133,9 @@ li {
   /*-----------------------------------------------------*/
   &.red {
     color: var(--red);
+  }
+  &.white {
+    color: var(--white);
   }
 }
 /*Retouch***************************************************************/
