@@ -2,6 +2,7 @@
   padding: 1.25rem 0.8rem;
   position: absolute;
   width: 100%;
+  z-index: 1;
   & > * {
     max-width: 75rem;
     position: relative;

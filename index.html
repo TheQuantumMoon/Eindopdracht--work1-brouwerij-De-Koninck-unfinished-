@@ -25,7 +25,20 @@
     <dialog class="modal" id="js-modal">
         <div class="warning">
             <img class="logo" src="static/images/modal/DeKoninck.svg" alt="">
-            <h2 class="bebas very-large center balance white text">Hey, ben je oud genoeg om bier te drinken?</h2>
+            <ul class="language-selection">
+                <li class="contents"><button class="selection-btn js-language-selection-btn active" data-position="1">
+                        <span class="bebas medium uppercase white">nl</span>
+                    </button></li>
+                <li class="contents"><button class="selection-btn js-language-selection-btn" data-position="2">
+                        <span class="bebas medium uppercase white">en</span>
+                    </button></li>
+                <li class="contents"><button class="selection-btn js-language-selection-btn" data-position="3">
+                        <span class="bebas medium uppercase white">fr</span>
+                    </button></li>
+            </ul>
+            <h2 class="bebas very-large center balance white text" id="js-modal-h2-text">Hey, ben je oud genoeg om bier
+                te
+                drinken?</h2>
             <svg class="hand" xmlns="http://www.w3.org/2000/svg" width="106" height="200" viewBox="0 0 106 200"
                 fill="none">
                 <path fill-rule="evenodd" clip-rule="evenodd"
@@ -33,9 +46,10 @@
                     fill="#9C1612" />
             </svg>
         </div>
-        <form method="dialog" id="js-modal-form">
+        <form class="age-verification" method="dialog" id="js-modal-form">
             <input type="checkbox" id="age" autofocus required>
-            <label class="hepta small uppercase" for="age">ja, ik ben oud genoeg om bier te drinken</label>
+            <label class="hepta small uppercase" id="js-modal-label-text" for="age">ja, ik ben oud genoeg om bier te
+                drinken</label>
             <button type="submit">
                 <svg class="roadsign" xmlns="http://www.w3.org/2000/svg" width="160" height="55" viewBox="0 0 160 55"
                     fill="none">
@@ -46,9 +60,12 @@
                         d="M114.262 1C117.011 1 119.639 2.13205 121.528 4.12988L139.727 23.3779C141.913 25.6909 141.913 29.3091 139.727 31.6221L121.528 50.8701C119.639 52.8679 117.011 54 114.262 54H1V1H114.262Z"
                         fill="#F5F4F0" stroke="black" stroke-width="2" />
                 </svg>
-                <p class="bebas extra-medium uppercase">Verder</p>
+                <p class="bebas extra-medium uppercase" id="js-modal-submit-text">Verder</p>
             </button>
         </form>
+        <p class="copyright cabin extra-small center white">© 2020 Stadsbrouwerij De Koninck<br>
+            Bier met liefde gebrouwen, drink je met verstand<br>
+            Deel geen content van deze site met personen jonger dan 18</p>
     </dialog>
 
     <header class="page-header">
@@ -85,7 +102,7 @@
                         </button></li>
                 </ul>
 
-                <ul class="secondary js-secondary active" data-position=1>
+                <ul class="secondary js-secondary-menu active" data-position=1>
                     <li class="contents"><a class="nav-item" href="#">
                             <p class="cabin small uppercase">Interactieve tour</p>
                         </a></li>
@@ -106,7 +123,7 @@
                         </a></li>
                 </ul>
 
-                <ul class="secondary js-secondary" data-position="2">
+                <ul class="secondary js-secondary-menu" data-position="2">
                     <li class="contents"><a class="nav-item" href="#">
                             <p class="cabin small uppercase">Tripel d'anvers</p>
                         </a></li>
@@ -121,7 +138,7 @@
                         </a></li>
                 </ul>
 
-                <ul class="secondary js-secondary" data-position="3">
+                <ul class="secondary js-secondary-menu" data-position="3">
                     <li class="contents"><a class="nav-item" href="#">
                             <p class="cabin small uppercase">Smakelijke ambachten & winkels</p>
                         </a></li>
@@ -130,7 +147,7 @@
                         </a></li>
                 </ul>
 
-                <ul class="secondary js-secondary" data-position="4">
+                <ul class="secondary js-secondary-menu" data-position="4">
                     <li class="contents"><a class="nav-item" href="#">
                             <p class="cabin small uppercase">Kalender</p>
                         </a></li>

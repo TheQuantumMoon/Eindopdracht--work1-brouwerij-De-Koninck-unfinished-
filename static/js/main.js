@@ -1,7 +1,13 @@
 const $modal = document.getElementById("js-modal");
+const $modalH2Text = document.getElementById("js-modal-h2-text");
+const $modalLabelText = document.getElementById("js-modal-label-text");
+const $modalSubmitText = document.getElementById("js-modal-submit-text");
+const $languageSelectionBtns = document.getElementsByClassName(
+  "js-language-selection-btn"
+);
 const $modalForm = document.getElementById("js-modal-form");
 const $navItemBtns = document.getElementsByClassName("js-nav-item-btn");
-const $secondaryMenus = document.getElementsByClassName("js-secondary");
+const $secondaryMenus = document.getElementsByClassName("js-secondary-menu");
 
 /**
  * Gives the element of the array with the given index the class "active",
@@ -30,6 +36,38 @@ if (!localStorage.getItem("18+")) {
   $modalForm.addEventListener("submit", (e) => {
     localStorage.setItem("18+", "true");
     // the modal gets closed by the form method
+  });
+}
+
+for (const $languageSelectionBtn of $languageSelectionBtns) {
+  $languageSelectionBtn.addEventListener("click", (e) => {
+    const index = String($languageSelectionBtn.dataset.position);
+    switch (index) {
+      case "1": // Dutch
+        $modalH2Text.textContent = "Hey, ben je oud genoeg om bier te drinken?";
+        $modalLabelText.textContent =
+          "Ja, ik ben oud genoeg om bier te drinken";
+        $modalSubmitText.textContent = "Verder";
+        break;
+      case "2": // English
+        $modalH2Text.textContent = "Hey, are you old enough to drink beer?";
+        $modalLabelText.textContent = "Yes, I'm old enough to drink beer";
+        $modalSubmitText.textContent = "Continue";
+        break;
+      case "3": // French
+        $modalH2Text.textContent =
+          "Hé, tu as l'âge légal pour boire de la bière ?";
+        $modalLabelText.textContent =
+          "Oui, j'ai l'âge légal pour boire de la bière.";
+        $modalSubmitText.textContent = "Continuer";
+        break;
+      default:
+        console.error(
+          "Invalid or missing data-position element at class js-language-selection-btn"
+        );
+        break;
+    }
+    toggleMakeActive($languageSelectionBtns, index);
   });
 }
 

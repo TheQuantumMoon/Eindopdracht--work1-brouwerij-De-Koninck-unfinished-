@@ -30,15 +30,28 @@
     left: 50%;
     transform: translateX(-50%);
   }
+  /*--------------------------------*/
+  & .language-selection {
+    display: flex;
+    position: absolute;
+    bottom: 0.5rem;
+    right: 0.5rem;
+  }
+  & .selection-btn {
+    &.active span {
+      text-decoration: underline 2px;
+      text-underline-offset: 1rem;
+    }
+  }
   /*-----------------------------------------------------*/
-  & form {
+  & .age-verification {
     padding: 1.2rem;
     background-color: var(--white);
     display: flex;
     gap: 1rem;
     align-items: center;
   }
-  & input {
+  & input[type="checkbox"] {
     appearance: none;
     position: relative;
     &::before {
@@ -73,11 +86,31 @@
   }
   & button {
     position: relative;
+    flex-shrink: 0;
     & p {
       position: absolute;
       left: 1.6rem;
       top: 50%;
       transform: translateY(-45%);
+    }
+  }
+  /*-----------------------------------------------------*/
+  & .copyright {
+    position: fixed;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 2rem;
+    text-wrap: nowrap;
+  }
+  @media (width >= 500px) {
+    & .language-selection {
+      bottom: unset;
+      top: 0.7rem;
+    }
+    & .selection-btn {
+      &.active span {
+        text-underline-offset: -2rem;
+      }
     }
   }
 }
