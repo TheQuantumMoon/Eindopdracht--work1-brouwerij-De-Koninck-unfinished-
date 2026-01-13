@@ -1,5 +1,7 @@
 .page-header {
   padding: 1.25rem 0.8rem;
+  position: absolute;
+  width: 100%;
   & > * {
     max-width: 75rem;
     position: relative;
@@ -62,7 +64,6 @@
     & .nav-item {
       background-color: var(--white);
       flex: 1 0 0;
-      cursor: pointer;
     }
     & .active {
       position: relative;
