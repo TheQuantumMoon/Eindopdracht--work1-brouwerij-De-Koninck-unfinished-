@@ -62,6 +62,7 @@
   & .page-map {
     container-type: inline-size;
     container-name: page-map-container;
+    border-bottom: none;
     & > * {
       padding: 2rem 1rem;
       &:not(:last-child) {
@@ -134,7 +135,6 @@
     /*-----------------------------------------------------*/
     & .page-map {
       display: flex;
-      border-bottom: none;
       & > :is(*, #helper) {
         flex-grow: 1;
         border-bottom: none;

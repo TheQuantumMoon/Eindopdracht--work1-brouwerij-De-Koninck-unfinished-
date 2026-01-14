@@ -72,10 +72,76 @@
     <h1 class="visually-hidden">Brouwerij De Koninck</h1>
 
     <header class="page-header">
+        <nav class="sliding-menu mobile" id="js-sliding-menu">
+            <button class="close-btn js-sliding-menu-btn">
+                <p class="bebas small uppercase">Sluiten</p>
+                <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 19 19" fill="none">
+                    <rect y="16.2635" width="23" height="3" transform="rotate(-45 0 16.2635)" fill="#E2231A" />
+                    <rect x="2.12134" width="23" height="3" transform="rotate(45 2.12134 0)" fill="#E2231A" />
+                </svg>
+            </button>
+
+            <div class="frame">
+                <div class="header">
+                    <img class="logo" src="static/images/page-header/De_Koninck_bieren_white.svg" alt="">
+                    <p class="hepta extra-small center white">Antwerpse stadsbrouwerij sinds 1833</p>
+                </div>
+
+                <h2 class="bebas medium uppercase red">Stadsbrouwerij</h2>
+                <ul class="cabin medium uppercase white">
+                    <li><a href="#">Interactieve tour</a></li>
+                    <li><a href="#">Nieuws</a></li>
+                    <li><a href="#">Tastings</a></li>
+                    <li><a href="#">Shop</a></li>
+                    <li><a href="#">Bars & restaurants</a></li>
+                </ul>
+
+                <h2 class="bebas medium uppercase red">Ambachten</h2>
+                <ul class="cabin medium uppercase white">
+                    <li><a href="#">Smakelijke ambachten</a></li>
+                    <li><a href="#">Bars & renstaurants</a></li>
+                </ul>
+
+                <h2 class="bebas medium uppercase red">Events</h2>
+                <ul class="cabin medium uppercase white">
+                    <li><a href="#">Kalender</a></li>
+                    <li><a href="#">Jouw event bij De Koninck</a></li>
+                </ul>
+
+                <h2 class="bebas medium uppercase red"><a href="#">Contact</a></h2>
+
+            </div>
+
+            <ul class="link-boxes">
+                <li><a href="#">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="9" height="18" viewBox="0 0 9 18" fill="none">
+                            <path fill-rule="evenodd" clip-rule="evenodd"
+                                d="M5.46386 5.77875V3.92651C5.46386 3.2309 5.92451 3.06873 6.24895 3.06873C6.57266 3.06873 8.24027 3.06873 8.24027 3.06873V0.010713L5.49782 0C2.45344 0 1.76063 2.28077 1.76063 3.74032V5.77875H0V8.92986H1.76063C1.76063 12.9738 1.76063 17.8464 1.76063 17.8464H5.46386C5.46386 17.8464 5.46386 12.9258 5.46386 8.92986H7.96271L8.28567 5.77875H5.46386Z"
+                                fill="white" />
+                        </svg>
+                    </a></li>
+
+                <li><a href="#">
+                        <img src="static/images/page-header/icon-instagram.svg" alt="">
+                    </a></li>
+
+                <li><a class="cabin medium uppercase white" href="#">Tickets</a></li>
+
+            </ul>
+
+            <ul class="cabin medium center uppercase white">
+                <li>2020 Stadsbrouwerij De Koninck</li>
+                <li><a href="#">Terms & conditions</a></li>
+                <li><a href="#">Privacy policy</a></li>
+                <li><a href="mailto:info@dekoninck.be">info@dekoninck.be</a></li>
+            </ul>
+
+        </nav>
+
         <div class="top">
             <span class="cabin extra-small balance white"><b>Bezoek de brouwerij vandaag tot 18u</b> - inkom voor
                 16u30</span>
-            <button class="menu-btn mobile">
+            <button class="menu-btn mobile js-sliding-menu-btn">
                 <p class="bebas small uppercase">Menu</p>
                 <svg xmlns="http://www.w3.org/2000/svg" width="27" height="19" viewBox="0 0 27 19" fill="none">
                     <rect width="23" height="3" fill="#E2231A" />
@@ -84,6 +150,7 @@
                 </svg>
             </button>
         </div>
+
         <div class="bottom">
             <a class="banner" href="index.html">
                 <img class="logo" width="200px" src="static/images/page-header/De_Koninck_bieren.svg" alt="">
@@ -348,6 +415,7 @@
     </footer> <!--page-footer-->
 
     <script src="static/js/main.js"></script>
+    <script src="static/js/startpagina.js"></script>
 </body>
 
 </html>
