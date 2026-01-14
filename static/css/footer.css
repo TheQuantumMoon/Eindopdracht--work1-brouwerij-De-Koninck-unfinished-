@@ -1,0 +1,77 @@
+.page-footer {
+  background-color: var(--red);
+  padding-block: 7rem 8rem;
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr;
+  &::before {
+    content: url(../images/page-footer/BottleCap.svg);
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+  & > *:not(:last-child) {
+    border-bottom: 1px solid var(--black);
+  }
+  /*-----------------------------------------------------*/
+  & .small {
+    padding: 2rem 1rem 3rem;
+    display: grid;
+    gap: 1rem;
+  }
+  & .underlined {
+    text-decoration: underline;
+    text-underline-offset: 0.9rem;
+  }
+  /*-----------------------------------------------------*/
+  & .location {
+    display: flex;
+    flex-direction: column;
+  }
+  & .location-map {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(../images/page-footer/Map.png);
+    background-position: center;
+    background-size: cover;
+    height: 18rem;
+    border-bottom: 1px solid var(--black);
+  }
+  & .location-info {
+    padding: 2rem 1rem 0;
+    display: grid;
+    gap: 0.5rem;
+  }
+  /*-----------------------------------------------------*/
+  @media (width >= 900px) {
+    & {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+    }
+    /*-----------------------------------------------------*/
+    & .discover {
+      border-inline: 1px solid var(--black);
+    }
+    /*-----------------------------------------------------*/
+    & .location {
+      flex-direction: row;
+      grid-column: 1 / span 3;
+      & > * {
+        flex: 1 0 0;
+        border-bottom: 1px solid var(--black);
+      }
+      & .center {
+        text-align: left;
+      }
+    }
+    & .location-info {
+      padding: 1.5rem;
+    }
+    & .link-list {
+      display: flex;
+      justify-content: space-between;
+    }
+  }
+}

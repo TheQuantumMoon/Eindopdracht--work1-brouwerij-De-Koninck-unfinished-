@@ -11,6 +11,9 @@ html {
 body {
   background-color: antiquewhite;
 }
+h2 {
+  line-height: 100%;
+}
 a {
   color: unset;
   text-decoration: unset;
@@ -28,6 +31,9 @@ ol {
 li {
   padding: 0;
 }
+address {
+  font-style: normal;
+}
 /*Fonts***************************************************************/
 .cabin {
   font-family: "Cabin", sans-serif;
@@ -37,14 +43,26 @@ li {
     line-height: 0.9375rem;
     letter-spacing: 0.01275rem;
   }
+  &.smaller {
+    font-size: 0.8125rem;
+    font-weight: 700;
+    letter-spacing: 0.01506rem;
+  }
   &.small {
     font-size: 0.84375rem;
     font-weight: 700;
     letter-spacing: 0.08438rem;
   }
+  &.medium {
+    font-size: 0.875rem;
+    font-weight: 700;
+    line-height: 1.875rem;
+    letter-spacing: 0.08438rem;
+  }
   /*-----------------------------------------------------*/
   &.center {
     text-align: center;
+    display: block;
   }
   &.balance {
     text-wrap: balance;
@@ -63,34 +81,43 @@ li {
 }
 .bebas {
   font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
   &.small {
     font-size: 1rem;
-    font-weight: 400;
     letter-spacing: 0.11763rem;
   }
   &.medium {
     font-size: 1.125rem;
-    font-weight: 400;
     letter-spacing: 0.13238rem;
   }
   &.extra-medium {
     font-size: 1.3125rem;
     letter-spacing: 0.15444rem;
-    font-weight: 400;
   }
   &.large {
     font-size: 1.75rem;
-    font-weight: 400;
     letter-spacing: 0.38888rem;
+  }
+  &.larger {
+    font-size: 2.375rem;
+    letter-spacing: 0.1875rem;
+  }
+  &.extra-large {
+    font-size: 3rem;
+    letter-spacing: 0.1875rem;
+  }
+  &.extra-larger {
+    font-size: 3.625rem;
+    letter-spacing: 0.18881rem;
   }
   &.very-large {
     font-size: 4.5rem;
-    font-weight: 400;
     line-height: 4.1795rem;
   }
   /*-----------------------------------------------------*/
   &.center {
     text-align: center;
+    display: block;
   }
   &.balance {
     text-wrap: balance;
@@ -123,6 +150,7 @@ li {
   /*-----------------------------------------------------*/
   &.center {
     text-align: center;
+    display: block;
   }
   &.balance {
     text-wrap: balance;

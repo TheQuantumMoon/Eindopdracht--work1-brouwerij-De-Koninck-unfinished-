@@ -34,12 +34,24 @@
     align-items: center;
     position: absolute;
     bottom: 1.5rem;
-    right: -2.1rem;
+    right: 0.7rem;
   }
   & .tickets-text {
-    width: 18rem;
+    width: 15rem;
     background-color: var(--white);
     padding: 1rem 1.3rem;
+    position: relative;
+    &::after {
+      content: "";
+      display: block;
+      height: 100%;
+      width: 2.8rem;
+      background-color: var(--white);
+
+      position: absolute;
+      top: 0;
+      right: -2.7rem;
+    }
   }
   & .tickets-icon {
     background-color: var(--red);
@@ -49,8 +61,7 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    position: relative;
-    right: 2.8rem;
+    z-index: 1;
   }
   /*-----------------------------------------------------*/
   @media (width >= 900px) {
