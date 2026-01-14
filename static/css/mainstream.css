@@ -3,6 +3,7 @@
   --white: white;
   --black: black;
   --red: hsl(3, 79%, 49%);
+  --red-dark: hsl(3, 79%, 42%);
 }
 /*Base***************************************************************/
 html {
@@ -12,7 +13,7 @@ body {
   background-color: antiquewhite;
 }
 h2 {
-  line-height: 100%;
+  line-height: 140%;
 }
 a {
   color: unset;
@@ -33,6 +34,18 @@ li {
 }
 address {
   font-style: normal;
+}
+input,
+input::placeholder {
+  color: var(--white);
+  font-family: "Cabin", sans-serif;
+  font-size: 0.84375rem;
+  font-weight: 700;
+  letter-spacing: 0.08438rem;
+  text-transform: uppercase;
+}
+[inert] {
+  overflow: hidden;
 }
 /*Fonts***************************************************************/
 .cabin {
@@ -132,19 +145,17 @@ address {
 }
 .hepta {
   font-family: "Hepta Slab", sans-serif;
+  font-weight: 400;
   &.extra-small {
     font-size: 0.46875rem;
-    font-weight: 400;
     letter-spacing: 0.06013rem;
   }
   &.small {
     font-size: 0.875rem;
-    font-weight: 400;
     letter-spacing: 0.10938rem;
   }
   &.medium {
     font-size: 1rem;
-    font-weight: 400;
     letter-spacing: 0.22225rem;
   }
   /*-----------------------------------------------------*/
@@ -169,6 +180,17 @@ address {
 /*Retouch***************************************************************/
 .contents {
   display: contents;
+}
+.visually-hidden {
+  border: 0;
+  clip: rect(0 0 0 0);
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  padding: 0;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
 }
 /*Response media queries***************************************************************/
 @media (width < 900px) {

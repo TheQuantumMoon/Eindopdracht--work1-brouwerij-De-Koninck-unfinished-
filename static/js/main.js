@@ -1,3 +1,4 @@
+const $body = document.body;
 const $modal = document.getElementById("js-modal");
 const $modalH2Text = document.getElementById("js-modal-h2-text");
 const $modalLabelText = document.getElementById("js-modal-label-text");
@@ -28,13 +29,16 @@ function toggleMakeActive($array, index) {
 // Start --------------------------------------------------------------------------
 
 /**
- * Checks if the user previously has confirmed to be 18+, if not shows the modal
- * When the modal is submitted, add an item to the localStorage for future reference
+ * Checks if the user previously has confirmed to be 18+, if not shows the modal.
+ * When the modal is on screen, the body will be inert and non scrollable.
+ * When the modal is submitted, add an item to the localStorage for future reference.
  */
 if (!localStorage.getItem("18+")) {
   $modal.showModal();
+  $body.setAttribute("inert", "true");
   $modalForm.addEventListener("submit", (e) => {
     localStorage.setItem("18+", "true");
+    $body.removeAttribute("inert");
     // the modal gets closed by the form method
   });
 }

@@ -64,6 +64,15 @@
     z-index: 1;
   }
   /*-----------------------------------------------------*/
+  & .socials {
+    position: absolute;
+    bottom: 4.5rem;
+    left: 1.5rem;
+    display: grid;
+    place-items: center;
+    gap: 1.5rem;
+  }
+  /*-----------------------------------------------------*/
   @media (width >= 900px) {
     & .container {
       gap: 10rem;

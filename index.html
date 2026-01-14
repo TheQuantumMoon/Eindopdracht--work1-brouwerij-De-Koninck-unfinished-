@@ -69,6 +69,8 @@
             Deel geen content van deze site met personen jonger dan 18</p>
     </dialog>
 
+    <h1 class="visually-hidden">Brouwerij De Koninck</h1>
+
     <header class="page-header">
         <div class="top">
             <span class="cabin extra-small balance white"><b>Bezoek de brouwerij vandaag tot 18u</b> - inkom voor
@@ -202,6 +204,21 @@
 
             </a>
 
+            <ul class="socials desktop">
+                <li class="facebook"><a href="#">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="9" height="18" viewBox="0 0 9 18" fill="none">
+                            <path fill-rule="evenodd" clip-rule="evenodd"
+                                d="M5.44825 5.79643V3.93852C5.44825 3.24078 5.90758 3.07811 6.2311 3.07811C6.55388 3.07811 8.21673 3.07811 8.21673 3.07811V0.0107458L5.48211 0C2.44643 0 1.7556 2.28774 1.7556 3.75176V5.79643H0V8.95717H1.7556C1.7556 13.0135 1.7556 17.901 1.7556 17.901H5.44825C5.44825 17.901 5.44825 12.9653 5.44825 8.95717H7.93996L8.262 5.79643H5.44825Z"
+                                fill="white" />
+                        </svg>
+                    </a></li>
+
+                <li class="instagram"><a href="#">
+                        <img src="static/images/hero/icon-instagram.svg" alt="">
+                        </svg>
+                    </a></li>
+            </ul>
+
         </section>
 
 
@@ -209,25 +226,25 @@
     </main>
 
     <footer class="page-footer">
-        <section class="small">
+        <div class="experience small-grid-item">
             <h2 class="bebas extra-larger center uppercase white">Beleef</h2>
             <p class="hepta medium center uppercase">Onze interactieve brouwerijtour</p>
             <a class="bebas extra-medium center uppercase underlined" href="#">Tickets & info</a>
-        </section>
+        </div>
 
-        <section class="discover small">
+        <div class="discover small-grid-item center-grid-item">
             <h2 class="bebas extra-larger center uppercase white">Ontdek</h2>
             <p class="hepta medium center uppercase">Onze ambachten, bars & resto's</p>
             <a class="bebas extra-medium center uppercase underlined" href="#">Info & openingsuren</a>
-        </section>
+        </div>
 
-        <section class="small">
+        <div class="book small-grid-item">
             <h2 class="bebas extra-larger center uppercase white">Boek</h2>
             <p class="hepta medium center uppercase">Een van onze eventlocaties</p>
             <a class="bebas extra-medium center uppercase underlined" href="#">Offerte op maat</a>
-        </section>
+        </div>
 
-        <section class="location">
+        <div class="location large-grid-item">
             <div class="location-map">
                 <img src="static/images/page-footer/MapPointer.svg" alt="">
             </div>
@@ -237,7 +254,7 @@
                 <p class="cabin smaller center white">Bezoek de brouwerij vandaag tot 18u (inkom voor 16u30)</p>
                 <address class="hepta medium center uppercase">Mechelsesteenweg 29 2018 Antwerpen <a
                         href="tel:+3238669690">+32 3 866 96 90</a></address>
-                <ul class="link-list">
+                <ul class="location-link-list">
                     <li><a class="cabin medium center" href="#">Google Maps</a></li>
                     <li><a class="cabin medium center" href="#">Openingsuren</a></li>
                     <li><a class="cabin medium center" href="#">Bereikbaarheid (.PDF)</a></li>
@@ -245,9 +262,90 @@
 
             </div>
 
-        </section>
+        </div>
 
-    </footer>
+        <form class="newsletter large-grid-item" action="">
+            <label class="visually-hidden" for="newsletter-email">E-mail</label>
+            <input id="newsletter-email" type="email" placeholder="Jouw e-mail address">
+            <button class="bebas extra-medium uppercase underlined" type="submit">Inschrijven</button>
+        </form>
+
+        <div class="page-map large-grid-item">
+            <nav class="city-brewery">
+                <h2 class="bebas larger uppercase white">Stadsbrouwerij</h2>
+                <ul class="link-list cabin medium uppercase">
+                    <li><a href="#">Interactieve tour</a></li>
+                    <li><a href="#">Events</a></li>
+                    <li><a href="#">Ambachten</a></li>
+                    <li><a href="#">Bars & restaurants</a></li>
+                    <li><a href="#">Shop</a></li>
+                </ul>
+            </nav>
+
+            <nav class="news-contact-beers center-grid-item">
+                <h2 class="bebas larger uppercase white">Nieuws<br>Contact<br>Bieren</h2>
+                <ul class="link-list cabin medium uppercase">
+                    <li><a href="#">Triple d'anvers</a></li>
+                    <li><a href="#">Bolleke</a></li>
+                    <li><a href="#">Wild Jo</a></li>
+                    <li><a href="#">Speciallekes</a></li>
+                </ul>
+            </nav>
+
+            <nav class="shops-bars-restos">
+                <h2 class="bebas larger uppercase white">Shops/<wbr>Bars/<wbr>Resto"s</h2>
+                <div class="flex-container">
+                    <ul class="link-list cabin medium uppercase">
+                        <li><a href="#">De Koninck bars</a></li>
+                        <li><a href="#">De Koninck shop</a></li>
+                        <li><a href="#">Only cheese</a></li>
+                        <li><a href="#">The butcher's store</a></li>
+                        <li><a href="#">The bakery</a></li>
+                        <li><a href="#">Jitsk chocolates</a></li>
+                        <li><a href="#">The butcher's son</a></li>
+                    </ul>
+
+                    <ul class="link-list cabin medium uppercase">
+                        <li><a href="#">Black smoke</a></li>
+                        <li><a href="#">Minestrone culinaire workshops</a></li>
+                        <li><a href="#">Velodrome</a></li>
+                        <li><a href="#">Brasserie De Pelgrim</a></li>
+                        <li><a href="#">Afspanning De Hand</a></li>
+                    </ul>
+
+                </div>
+
+            </nav>
+
+        </div>
+
+        <div class="warning large-grid-item">
+            <p class="hepta medium center uppercase">Bier met liefde gebrouwen, drink je met verstand</p>
+        </div>
+
+        <div class="copyright large-grid-item">
+            <ul class="socials">
+                <li><a href="#">
+                        <img src="static/images/page-footer/Facebook.png" alt="">
+                    </a></li>
+                <li><a href="#">
+                        <img src="static/images/page-footer/Instagram.png" alt="">
+                    </a></li>
+            </ul>
+
+            <ul class="link-list cabin medium center uppercase">
+                <li><a href="#">©2020 Stadsbrouwerij De Koninck</a></li>
+                <li><a href="mailto:info@dekoninck.be">info@dekoninck.be</a></li>
+            </ul>
+
+            <ul class="link-list cabin medium center uppercase">
+                <li><a href="#">Privacy policy</a></li>
+                <li><a href="#">Terms & conditions</a></li>
+            </ul>
+
+        </div>
+
+    </footer> <!--page-footer-->
 
     <script src="static/js/main.js"></script>
 </body>
