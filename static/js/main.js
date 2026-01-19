@@ -1,4 +1,6 @@
 const $body = document.body;
+const $slidingMenu = document.getElementById("js-sliding-menu");
+const $slidingMenuBtns = document.getElementsByClassName("js-sliding-menu-btn");
 const $modal = document.getElementById("js-modal");
 const $modalH2Text = document.getElementById("js-modal-h2-text");
 const $modalLabelText = document.getElementById("js-modal-label-text");
@@ -40,6 +42,16 @@ if (!localStorage.getItem("18+")) {
     localStorage.setItem("18+", "true");
     $body.removeAttribute("inert");
     // the modal gets closed by the form method
+  });
+}
+
+/**
+ * Put an event listener on the open and close button for the sliding menu.
+ * When clicked, the menu wil toggle the class "active", making it appear and disappear.
+ */
+for (const $slidingMenuBtn of $slidingMenuBtns) {
+  $slidingMenuBtn.addEventListener("click", (e) => {
+    $slidingMenu.classList.toggle("active");
   });
 }
 
