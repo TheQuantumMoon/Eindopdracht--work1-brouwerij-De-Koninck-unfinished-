@@ -83,50 +83,126 @@
 }
 
 .discover-beers {
-  padding: 2.5rem 1rem 6rem;
+  padding: 2.5rem 0 6rem;
   background-color: var(--black);
 
-  & .header {
-    padding-bottom: 1rem;
-  }
   & .beers {
-    overflow-x: scroll;
-    scrollbar-width: none;
+    overflow-x: auto;
     position: relative;
-    /* &::before {
+    display: flex;
+    scrollbar-width: thin;
+    scrollbar-color: var(--red) transparent;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    anchor-name: --my-carousel;
+    &::before {
       content: "";
       background-color: var(--white);
-      display: block;
       height: 28rem;
-      width: 100%;
+      display: block;
+      width: 400%;
       position: absolute;
       bottom: 0;
       left: 0;
-    } */
+    }
+    &::scroll-button(left) {
+      content: url(../images/discover-beers/scroll_button_left.svg) / "Previous";
+      right: calc(anchor(left) - 5rem);
+      top: calc(anchor(bottom));
+    }
+    &::scroll-button(right) {
+      content: url(../images/discover-beers/scroll_button_right.svg) / "Next";
+      left: calc(anchor(right) - 5rem);
+      top: calc(anchor(bottom));
+    }
+    &::scroll-button(*) {
+      margin-top: 1rem;
+      border: 0;
+      font-size: 2rem;
+      background: none;
+      opacity: 0.7;
+      cursor: pointer;
+      position: absolute;
+      position-anchor: --my-carousel;
+    }
+    &::scroll-button(*):hover,
+    &::scroll-button(*):focus {
+      opacity: 1;
+    }
+    &::scroll-button(*):active {
+      translate: 1px 1px;
+    }
+    &::scroll-button(*):disabled {
+      opacity: 0.2;
+      cursor: unset;
+    }
+  }
+  & .beer {
+    flex: 0 0 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    scroll-snap-align: center;
+  }
+  & .letter {
+    position: absolute;
+    top: 9rem;
   }
   & .bottle {
     height: 28rem;
+    width: 7.32044rem;
+    margin-bottom: 3rem;
   }
   & .triple {
-    & .bottle {
-      transform: rotate(3deg);
-    }
-  }
-
-  & a {
-    position: relative;
-    display: block;
     &::after {
       content: "";
       display: block;
+      background-color: var(--white);
+      height: 20rem;
+      width: 6rem;
+      position: absolute;
+      top: 12.45rem;
+      left: calc(50% + 1.75rem);
+    }
+    & .bottle {
+      transform: rotate(3deg);
+    }
+    & .text {
+      position: relative;
+      top: 12rem;
+      right: 6rem;
+      transform: rotate(-4deg);
+    }
+  }
+  & a {
+    position: relative;
+    margin-bottom: 2rem;
+    &::after {
+      content: "";
       width: 7rem;
       background-color: var(--red);
       border-bottom: 2px solid var(--red);
-
       position: absolute;
       bottom: -0.5rem;
       left: 50%;
       transform: translateX(-50%);
+    }
+  }
+  /*-----------------------------------------------------*/
+  @media (width >= 900px) {
+    & {
+      background-color: var(--white);
+      padding: 0 1rem 0;
+    }
+    & .beers {
+      flex-direction: column;
+      &::before {
+        display: none;
+      }
+      &::scroll-button(*) {
+        display: none;
+      }
     }
   }
 }
