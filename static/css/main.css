@@ -76,7 +76,6 @@ fieldset {
   &.medium {
     font-size: 0.875rem;
     font-weight: 700;
-    line-height: 1.875rem;
     letter-spacing: 0.08438rem;
   }
   /*-----------------------------------------------------*/
@@ -100,6 +99,9 @@ fieldset {
   /*-----------------------------------------------------*/
   &.white {
     color: var(--white);
+  }
+  &.grey {
+    color: grey;
   }
   &.black {
     color: var(--black);
@@ -145,6 +147,14 @@ fieldset {
     font-size: 4.5rem;
     line-height: 4.1795rem;
   }
+  &.very-larger {
+    font-size: 4.875rem;
+    line-height: 4.2rem;
+  }
+  &.extra-very-large {
+    font-size: 9.75rem;
+    line-height: 8.04375rem;
+  }
   /*-----------------------------------------------------*/
   &.bold {
     font-weight: bold;
@@ -159,6 +169,9 @@ fieldset {
   }
   &.uppercase {
     text-transform: uppercase;
+  }
+  &.nowrap {
+    text-wrap: nowrap;
   }
   /*-----------------------------------------------------*/
   &.white {

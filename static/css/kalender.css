@@ -1,0 +1,112 @@
+.hero {
+  background-image:
+    linear-gradient(180deg, rgba(0, 0, 0, 0.75) 0%, rgba(0, 0, 0, 0.2) 100%),
+    url(../images/kalender/hero/hero-image.png);
+  background-size: cover;
+  background-position: center;
+  height: 38rem;
+  padding-top: 21rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  & h1 {
+    -webkit-text-stroke-width: 3px;
+    -webkit-text-stroke-color: #000;
+  }
+  & svg {
+    transition: transform 0.4s ease-in-out;
+    &:hover {
+      transform: translateY(7%);
+    }
+  }
+}
+.events {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  max-width: 60rem;
+  margin-inline: auto;
+  margin-bottom: 9rem;
+  position: relative;
+
+  &::before {
+    content: "2025";
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: -1;
+    color: var(--white);
+    font-family: "Bebas Neue";
+    font-size: 29rem;
+    line-height: 23.48144rem;
+  }
+
+  & h2 {
+    margin-top: 6rem;
+  }
+  & .event {
+    display: flex;
+    padding-inline: 2rem;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    &::before {
+      content: "";
+      background-color: var(--white);
+      height: calc(100% - 4rem);
+      width: 100%;
+      position: absolute;
+      bottom: 0;
+      z-index: -1;
+    }
+  }
+  & .calender {
+    height: 8rem;
+    aspect-ratio: 1/1;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 5px 5px black;
+  }
+  & .calender-month {
+    background-color: var(--red);
+    flex: 1 0 0;
+  }
+  & .calender-date {
+    background-color: var(--white);
+    flex: 2 0 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  & .info {
+    padding-top: 2rem;
+    text-align: center;
+    text-wrap: balance;
+  }
+  & .link {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    padding: 2rem;
+  }
+  @media (width >= 900px) {
+    & .event {
+      height: 15rem;
+      padding-inline: 0;
+      flex-direction: row;
+      &::before {
+        height: 100%;
+        width: calc(100% - 4rem);
+        bottom: unset;
+        right: 0;
+      }
+    }
+    & .info {
+      padding-left: 4rem;
+      padding-top: 0;
+      text-align: left;
+    }
+  }
+}
