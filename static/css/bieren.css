@@ -17,3 +17,65 @@
     -webkit-text-stroke-color: #000;
   }
 }
+.beers {
+  & .beer-list {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: 1fr;
+    max-width: 75rem;
+    margin-inline: auto;
+  }
+  & .beer {
+    background-color: var(--white);
+    padding: 4rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+
+    position: relative;
+    height: 50rem;
+  }
+  & .letter {
+    flex-grow: 1;
+    width: auto;
+  }
+  & .marker {
+    position: absolute;
+  }
+  & .bottle {
+    position: absolute;
+    height: 90%;
+    object-fit: contain;
+  }
+  & .beer-link {
+    text-decoration: underline;
+    text-underline-offset: 1rem;
+  }
+
+  & .tripel {
+    & .marker {
+      left: calc(50% + 9rem);
+      top: 2rem;
+      transform: translateX(-50%) rotate(7deg);
+    }
+    & .bottle {
+      top: -7%;
+      right: 40%;
+      transform: rotate(5deg);
+    }
+  }
+  @media (width >= 900px) {
+    & .beer-list {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    & .beer {
+      &:nth-child(2n - 1) {
+        transform: translateY(-16rem);
+      }
+      &:nth-child(2n) {
+        transform: translateY(-8rem);
+      }
+    }
+  }
+}

@@ -248,6 +248,11 @@ fieldset {
     line-height: 1.5275rem;
     letter-spacing: -0.0395rem;
   }
+  &.large {
+    font-size: 2.7125rem;
+    line-height: 2.4025rem;
+    letter-spacing: -0.07138rem;
+  }
   /*-----------------------------------------------------*/
   &.center {
     text-align: center;
