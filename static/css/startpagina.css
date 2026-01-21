@@ -81,3 +81,52 @@
     }
   }
 }
+
+.discover-beers {
+  padding: 2.5rem 1rem 6rem;
+  background-color: var(--black);
+
+  & .header {
+    padding-bottom: 1rem;
+  }
+  & .beers {
+    overflow-x: scroll;
+    scrollbar-width: none;
+    position: relative;
+    /* &::before {
+      content: "";
+      background-color: var(--white);
+      display: block;
+      height: 28rem;
+      width: 100%;
+      position: absolute;
+      bottom: 0;
+      left: 0;
+    } */
+  }
+  & .bottle {
+    height: 28rem;
+  }
+  & .triple {
+    & .bottle {
+      transform: rotate(3deg);
+    }
+  }
+
+  & a {
+    position: relative;
+    display: block;
+    &::after {
+      content: "";
+      display: block;
+      width: 7rem;
+      background-color: var(--red);
+      border-bottom: 2px solid var(--red);
+
+      position: absolute;
+      bottom: -0.5rem;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+  }
+}
