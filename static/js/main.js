@@ -6,7 +6,7 @@ const $modalH2Text = document.getElementById("js-modal-h2-text");
 const $modalLabelText = document.getElementById("js-modal-label-text");
 const $modalSubmitText = document.getElementById("js-modal-submit-text");
 const $languageSelectionBtns = document.getElementsByClassName(
-  "js-language-selection-btn"
+  "js-language-selection-btn",
 );
 const $modalForm = document.getElementById("js-modal-form");
 const $navItemBtns = document.getElementsByClassName("js-nav-item-btn");
@@ -83,7 +83,7 @@ for (const $languageSelectionBtn of $languageSelectionBtns) {
         break;
       default:
         console.error(
-          "Invalid or missing data-position element at class js-language-selection-btn"
+          "Invalid or missing data-position element at class js-language-selection-btn",
         );
         break;
     }
@@ -96,7 +96,7 @@ for (const $languageSelectionBtn of $languageSelectionBtns) {
  * witch makes it possible to cycle to secondary menus +animation triangle
  */
 for (const $navItemBtn of $navItemBtns) {
-  $navItemBtn.addEventListener("click", (e) => {
+  $navItemBtn.addEventListener("mouseover", (e) => {
     const index = String($navItemBtn.dataset.position);
     toggleMakeActive($secondaryMenus, index);
     toggleMakeActive($navItemBtns, index);

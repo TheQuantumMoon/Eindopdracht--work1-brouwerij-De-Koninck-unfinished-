@@ -218,7 +218,6 @@
     }
     & .beers {
       flex-direction: column;
-      gap: 38rem;
       &::before {
         display: none;
       }

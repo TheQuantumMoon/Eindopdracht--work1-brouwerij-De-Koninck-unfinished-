@@ -10,15 +10,15 @@
 
 #### HTML
 
-- [ ] Homepagina
-- [ ] Bieren overzicht pagina
+- [x] Homepagina
+- [x] Bieren overzicht pagina
 - [ ] Bier detail pagina: Bolleke
 - [ ] Kalender pagina
 
 #### CSS Mobile
 
-- [ ] Homepagina
-- [ ] Bieren overzicht pagina
+- [x] Homepagina
+- [x] Bieren overzicht pagina
 - [ ] Bier detail pagina: Bolleke
 - [ ] Kalender pagina
 
@@ -31,26 +31,26 @@
 
 #### JS
 
-- [ ] Events pagina
+- [x] Events pagina
 
 ### Nice to have
 
 #### HTML
 
 - [ ] Wild Jo
-- [ ] Contactpagina
+- [x] Contactpagina
 
 #### CSS Mobile
 
 - [ ] Extra transities en effecten
 - [ ] Wild Jo
-- [ ] Contactpagina
+- [x] Contactpagina
 
 #### CSS Desktop
 
 - [ ] Extra transities en effecten
 - [ ] Wild Jo
-- [ ] Contactpagina
+- [x] Contactpagina
 
 #### JS
 

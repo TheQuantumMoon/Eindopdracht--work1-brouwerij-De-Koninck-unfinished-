@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="nl">
 
 <head>
     <!--META-->
@@ -28,7 +28,7 @@
 <body>
     <dialog class="modal" id="js-modal">
         <div class="warning">
-            <img class="logo" src="static/images/modal/DeKoninck.svg" alt="">
+            <img class="logo" src="static/images/modal/DeKoninck.svg" alt="De Koninck logo">
             <ul class="language-selection">
                 <li class="contents"><button class="selection-btn js-language-selection-btn active" data-position="1">
                         <span class="bebas medium uppercase white">nl</span>
@@ -64,7 +64,7 @@
                         d="M114.262 1C117.011 1 119.639 2.13205 121.528 4.12988L139.727 23.3779C141.913 25.6909 141.913 29.3091 139.727 31.6221L121.528 50.8701C119.639 52.8679 117.011 54 114.262 54H1V1H114.262Z"
                         fill="#F5F4F0" stroke="black" stroke-width="2" />
                 </svg>
-                <p class="bebas extra-medium uppercase" id="js-modal-submit-text">Verder</p>
+                <span class="bebas extra-medium uppercase" id="js-modal-submit-text">Verder</span>
             </button>
         </form>
         <p class="copyright cabin extra-small center white">© 2020 Stadsbrouwerij De Koninck<br>
@@ -75,16 +75,17 @@
     <header class="page-header">
         <nav class="sliding-menu mobile" id="js-sliding-menu">
             <button class="close-btn js-sliding-menu-btn">
-                <p class="bebas small uppercase">Sluiten</p>
+                <span class="bebas small uppercase">Sluiten</span>
                 <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" viewBox="0 0 19 19" fill="none">
                     <rect y="16.2635" width="23" height="3" transform="rotate(-45 0 16.2635)" fill="#E2231A" />
                     <rect x="2.12134" width="23" height="3" transform="rotate(45 2.12134 0)" fill="#E2231A" />
                 </svg>
+
             </button>
 
             <div class="frame">
                 <div class="header">
-                    <img class="logo" src="static/images/page-header/De_Koninck_bieren_white.svg" alt="">
+                    <img class="logo" src="static/images/page-header/De_Koninck_bieren_white.svg" alt="Logo de Koninck">
                     <p class="hepta extra-small center white">Antwerpse stadsbrouwerij sinds 1833</p>
                 </div>
 
@@ -120,11 +121,14 @@
                                 d="M5.46386 5.77875V3.92651C5.46386 3.2309 5.92451 3.06873 6.24895 3.06873C6.57266 3.06873 8.24027 3.06873 8.24027 3.06873V0.010713L5.49782 0C2.45344 0 1.76063 2.28077 1.76063 3.74032V5.77875H0V8.92986H1.76063C1.76063 12.9738 1.76063 17.8464 1.76063 17.8464H5.46386C5.46386 17.8464 5.46386 12.9258 5.46386 8.92986H7.96271L8.28567 5.77875H5.46386Z"
                                 fill="white" />
                         </svg>
-                    </a></li>
+
+                    </a>
+                </li>
 
                 <li><a href="#">
-                        <img src="static/images/page-header/icon-instagram.svg" alt="">
-                    </a></li>
+                        <img src="static/images/page-header/icon-instagram.svg" alt="Instagram logo">
+                    </a>
+                </li>
 
                 <li><a class="cabin medium uppercase white" href="#">Tickets</a></li>
 
@@ -143,88 +147,125 @@
             <span class="cabin extra-small balance white"><b>Bezoek de brouwerij vandaag tot 18u</b> - inkom voor
                 16u30</span>
             <button class="menu-btn mobile js-sliding-menu-btn">
-                <p class="bebas small uppercase">Menu</p>
+                <span class="bebas small uppercase">Menu</span>
                 <svg xmlns="http://www.w3.org/2000/svg" width="27" height="19" viewBox="0 0 27 19" fill="none">
                     <rect width="23" height="3" fill="#E2231A" />
                     <rect y="8" width="27" height="3" fill="#E2231A" />
                     <rect y="16" width="23" height="3" fill="#E2231A" />
                 </svg>
+
             </button>
+
         </div>
 
         <div class="bottom">
             <a class="banner" href="index.html">
-                <img class="logo" width="200px" src="static/images/page-header/De_Koninck_bieren.svg" alt="">
+                <img class="logo" width="200" src="static/images/page-header/De_Koninck_bieren.svg"
+                    alt="Logo de Koninck">
                 <p class="hepta extra-small center red">Antwerpse stadsbrouwerij sinds 1833</p>
             </a>
+
             <nav class="navigation desktop">
                 <ul class="primary">
-                    <li class="contents"><button class="nav-item active js-nav-item-btn" data-position="1" href="#">
+                    <li class="contents"><a class="nav-item active js-nav-item-btn" data-position="1" href="index.html">
                             <p class="bebas medium uppercase">Stadsbrouwerij</p>
-                        </button></li>
-                    <li class="contents"><button class="nav-item js-nav-item-btn" data-position="2" href="#">
+                        </a></li>
+
+                    <li class="contents"><a class="nav-item js-nav-item-btn" data-position="2" href="bieren.html">
                             <p class="bebas medium uppercase">Bieren</p>
-                        </button></li>
-                    <li class="contents"><button class="nav-item js-nav-item-btn" data-position="3" href="#">
+                        </a></li>
+
+                    <li class="contents"><a class="nav-item js-nav-item-btn" data-position="3" href="#">
                             <p class="bebas medium uppercase">Ambachten</p>
-                        </button></li>
-                    <li class="contents"><button class="nav-item js-nav-item-btn" data-position="4" href="#">
+                        </a></li>
+
+                    <li class="contents"><a class="nav-item js-nav-item-btn" data-position="4" href="kalender.html">
                             <p class="bebas medium uppercase">Evenementen</p>
-                        </button></li>
+                        </a></li>
+
                 </ul>
 
                 <ul class="secondary js-secondary-menu active" data-position=1>
                     <li class="contents"><a class="nav-item" href="#">
                             <p class="cabin small uppercase">Interactieve tour</p>
-                        </a></li>
+                        </a>
+                    </li>
+
                     <li class="contents"><a class="nav-item" href="#">
                             <p class="cabin small uppercase">Tastings</p>
-                        </a></li>
+                        </a>
+                    </li>
+
                     <li class="contents"><a class="nav-item" href="#">
                             <p class="cabin small uppercase">Nieuws</p>
-                        </a></li>
-                    <li class="contents"><a class="nav-item" href="#">
+                        </a>
+                    </li>
+
+                    <li class="contents"><a class="nav-item" href="contact.html">
                             <p class="cabin small uppercase">Contact</p>
-                        </a></li>
+                        </a>
+                    </li>
+
                     <li class="contents"><a class="nav-item" href="#">
                             <p class="cabin small uppercase">Vacatures</p>
-                        </a></li>
+                        </a>
+                    </li>
+
                     <li class="contents"><a class="nav-item red" href="#">
                             <p class="cabin small uppercase">Tickets</p>
-                        </a></li>
+                        </a>
+                    </li>
+
                 </ul>
 
                 <ul class="secondary js-secondary-menu" data-position="2">
                     <li class="contents"><a class="nav-item" href="#">
                             <p class="cabin small uppercase">Tripel d'anvers</p>
-                        </a></li>
-                    <li class="contents"><a class="nav-item" href="#">
+                        </a>
+                    </li>
+
+                    <li class="contents"><a class="nav-item" href="bolleke.html">
                             <p class="cabin small uppercase">Bolleke</p>
-                        </a></li>
+                        </a>
+                    </li>
+
                     <li class="contents"><a class="nav-item" href="#">
                             <p class="cabin small uppercase">Wild Jo</p>
-                        </a></li>
+                        </a>
+                    </li>
+
                     <li class="contents"><a class="nav-item" href="#">
                             <p class="cabin small uppercase">Speciallekes</p>
-                        </a></li>
+                        </a>
+                    </li>
+
                 </ul>
 
                 <ul class="secondary js-secondary-menu" data-position="3">
                     <li class="contents"><a class="nav-item" href="#">
                             <p class="cabin small uppercase">Smakelijke ambachten & winkels</p>
-                        </a></li>
+                        </a>
+                    </li>
+
                     <li class="contents"><a class="nav-item" href="#">
                             <p class="cabin small uppercase">Bars & restaurants</p>
-                        </a></li>
+                        </a>
+                    </li>
+
                 </ul>
 
                 <ul class="secondary js-secondary-menu" data-position="4">
-                    <li class="contents"><a class="nav-item" href="#">
+                    <li class="contents"><a class="nav-item" href="kalender.html">
                             <p class="cabin small uppercase">Kalender</p>
-                        </a></li>
+                        </a>
+                    </li>
+
                 </ul>
+
             </nav>
+
         </div>
+
     </header>
 
     <main>
@@ -392,7 +433,7 @@
 
         <div class="location large-grid-item">
             <div class="location-map">
-                <img src="static/images/page-footer/MapPointer.svg" alt="">
+                <img src="static/images/page-footer/MapPointer.svg" alt="De Koninck map marker">
             </div>
 
             <div class="location-info">
@@ -410,7 +451,7 @@
 
         </div>
 
-        <form class="newsletter large-grid-item" action="">
+        <form class="newsletter large-grid-item">
             <label class="visually-hidden" for="newsletter-email">E-mail</label>
             <input id="newsletter-email" type="email" placeholder="Jouw e-mail address">
             <button class="bebas extra-medium uppercase underlined" type="submit">Inschrijven</button>
@@ -471,11 +512,11 @@
 
         <div class="copyright large-grid-item">
             <ul class="socials">
-                <li><a href="#">
-                        <img src="static/images/page-footer/Facebook.png" alt="">
+                <li><a href="https://www.facebook.com" target="_blank">
+                        <img src="static/images/page-footer/Facebook.png" alt="Facebook logo">
                     </a></li>
-                <li><a href="#">
-                        <img src="static/images/page-footer/Instagram.png" alt="">
+                <li><a href="https://www.instagram.com" target="_blank">
+                        <img src="static/images/page-footer/Instagram.png" alt="Instagram logo">
                     </a></li>
             </ul>
 

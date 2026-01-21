@@ -76,7 +76,7 @@
 
   & .background-text {
     color: hsl(47, 26%, 89%);
-    font-size: 13vw;
+    font-size: clamp(2rem, 15vw, 10rem);
     line-height: 8.04375rem;
   }
   & header {
