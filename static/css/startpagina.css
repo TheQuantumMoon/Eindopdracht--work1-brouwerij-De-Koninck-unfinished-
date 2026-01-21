@@ -74,6 +74,16 @@
   }
   /*-----------------------------------------------------*/
   @media (width >= 900px) {
+    &::before {
+      content: "";
+      display: block;
+      background-color: var(--white);
+      height: 4rem;
+      width: 50%;
+      position: absolute;
+      bottom: 0;
+      left: 0;
+    }
     & .container {
       gap: 10rem;
       flex-direction: row;
@@ -81,7 +91,18 @@
     }
   }
 }
-
+.main-flex-container {
+  display: flex;
+  flex-direction: column;
+  @media (width >= 900px) {
+    & {
+      flex-direction: row;
+      & > * {
+        flex: 1 0 0;
+      }
+    }
+  }
+}
 .discover-beers {
   padding: 2.5rem 0 6rem;
   background-color: var(--black);
@@ -193,16 +214,186 @@
   @media (width >= 900px) {
     & {
       background-color: var(--white);
-      padding: 0 1rem 0;
+      padding: 0;
     }
     & .beers {
       flex-direction: column;
+      gap: 38rem;
       &::before {
         display: none;
       }
       &::scroll-button(*) {
         display: none;
       }
+    }
+  }
+}
+.events {
+  container-type: inline-size;
+  container-name: events-container;
+  & .event-small {
+    & > * {
+      height: 22rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1.25rem;
+      padding-inline: 1.25rem;
+      background-size: cover;
+      background-position: center;
+    }
+  }
+  & .event-large {
+    height: 45rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-inline: 1.5rem;
+
+    background-size: cover;
+    background-position: center;
+  }
+  & .link-group {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+  }
+  & a {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.4rem;
+  }
+  & .dk {
+    position: absolute;
+    top: 1rem;
+  }
+  & .shield {
+    position: absolute;
+    padding: 1.5rem;
+    top: 0rem;
+    height: 100%;
+  }
+  & .sphere {
+    position: absolute;
+    width: 17.5rem;
+    height: 17.5rem;
+    clip-path: circle();
+    background-color: var(--black);
+    opacity: 0.2134;
+  }
+  & .text-group {
+    display: grid;
+    gap: 1rem;
+    z-index: 1;
+    max-width: 28rem;
+  }
+  & .calender {
+    background-color: var(--white);
+    width: 4.5rem;
+    aspect-ratio: 1/1;
+  }
+  & .calender-container {
+    display: flex;
+    gap: 0.5rem;
+  }
+  & .day {
+    line-height: 1;
+  }
+  & .instagram {
+    position: absolute;
+    inset: 1rem;
+  }
+  /*-----------------------------------------------------*/
+  & .afterwork {
+    background-color: var(--red);
+  }
+  & .velodome {
+    background-image: url(../images/events/afterwork.png);
+    position: relative;
+  }
+  & .velodome-tag {
+    position: relative;
+    left: 4rem;
+    top: 3rem;
+  }
+  & .velodome-p {
+    position: relative;
+    top: 5.45rem;
+    left: 3.5rem;
+    z-index: 1;
+  }
+  & .velodome-time {
+    position: absolute;
+    bottom: 3.5rem;
+  }
+  /*-----------------------------------------------------*/
+  & .wild-jo-market {
+    background-image: url(../images/events/market.jpg);
+    padding-top: 4.25rem;
+    gap: 4.25rem;
+  }
+  /*-----------------------------------------------------*/
+  & .kleir {
+    background-image: url(../images/events/kleir.png);
+    justify-content: center;
+  }
+  & .kleir-p {
+    position: absolute;
+  }
+  & .disco {
+    background-image: url(../images/events/disco-text.png);
+  }
+  /*-----------------------------------------------------*/
+  & .tour {
+    background-image:
+      linear-gradient(180deg, rgba(0, 0, 0, 0.75) 0%, rgba(0, 0, 0, 0.2) 100%),
+      url(../images/events/rondleiding.png);
+    position: relative;
+    justify-content: center;
+  }
+  & .tour-text {
+  }
+  /*-----------------------------------------------------*/
+  & .tapping {
+    background-image: url(../images/events/getapt.png);
+  }
+  & .tapped {
+    background-color: var(--red);
+    padding-top: 2.5rem;
+    position: relative;
+    &::before {
+      content: "";
+      background-color: var(--red);
+      width: 2rem;
+      height: 2rem;
+      position: absolute;
+      top: -1rem;
+      transform: rotate(45deg);
+    }
+  }
+  /*-----------------------------------------------------*/
+  & .your-event {
+    background-image:
+      linear-gradient(180deg, rgba(0, 0, 0, 0.75) 0%, rgba(0, 0, 0, 0.2) 100%),
+      url(../images/events/your-event.png);
+    position: relative;
+    justify-content: center;
+  }
+  & .your-event-text {
+  }
+  /*-----------------------------------------------------*/
+  @container events-container (width >= 700px) {
+    & .event-small {
+      display: flex;
+      & > * {
+        flex: 1 0 0;
+      }
+    }
+    & .tapped::before {
+      top: 50%;
+      left: -1rem;
+      transform: translateY(-50%) rotate(45deg);
     }
   }
 }

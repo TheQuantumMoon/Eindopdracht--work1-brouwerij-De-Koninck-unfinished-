@@ -1,0 +1,19 @@
+.hero {
+  background-image:
+    linear-gradient(180deg, rgba(0, 0, 0, 0.75) 0%, rgba(0, 0, 0, 0.2) 100%),
+    url(../images/contact/hero/hero-image.png);
+  background-size: cover;
+  background-position: center;
+  height: 45rem;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+
+  & h1 {
+    position: relative;
+    top: 21rem;
+
+    -webkit-text-stroke-width: 3px;
+    -webkit-text-stroke-color: #000;
+  }
+}
