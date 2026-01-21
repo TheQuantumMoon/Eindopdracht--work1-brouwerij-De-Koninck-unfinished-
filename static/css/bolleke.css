@@ -1,0 +1,196 @@
+body {
+  background-color: var(--red);
+}
+.page-header {
+  position: static;
+}
+.hero {
+  margin-inline: 0.8rem;
+  border: 2px solid var(--white);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 5rem;
+  max-width: 75rem;
+  margin-inline: auto;
+
+  & .beer-img {
+    width: 13.5rem;
+  }
+  & header {
+    position: relative;
+    left: calc(-1rem - 2px);
+    width: 100vw;
+    & h1 {
+      font-size: 37.5vw;
+      max-width: 100vw;
+      line-height: 1;
+    }
+    & h2 {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+  }
+  & .intro {
+    text-align: center;
+  }
+  & .field {
+    background-color: var(--white);
+    padding-bottom: 15rem;
+  }
+  & article {
+    padding: 1rem;
+  }
+  & .bike {
+    width: 20rem;
+    position: absolute;
+    left: 0;
+    bottom: -3rem;
+    object-fit: contain;
+  }
+  @media (width >= 900px) {
+    & .field {
+      display: flex;
+      gap: 15rem;
+    }
+  }
+}
+.tabel {
+  max-width: 75rem;
+  margin-inline: auto;
+
+  & header {
+    position: relative;
+    & p {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      font-size: clamp(1rem, 7vw, 5rem);
+    }
+    & h2 {
+      color: hsl(2, 79%, 34%);
+      font-size: clamp(2rem, 16vw, 9rem);
+      line-height: 1;
+    }
+  }
+  & .hand {
+    margin-inline: auto;
+    width: 10vw;
+  }
+}
+.king {
+  max-width: 75rem;
+  margin-inline: auto;
+
+  & header {
+    position: relative;
+    & p {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      font-size: clamp(1rem, 7vw, 5rem);
+    }
+    & h2 {
+      color: hsl(2, 79%, 34%);
+      font-size: clamp(2rem, 16vw, 12rem);
+      line-height: 1;
+    }
+  }
+  & .hand {
+    margin-inline: auto;
+    width: 10vw;
+  }
+  & .button {
+    position: relative;
+    & span {
+      text-wrap: nowrap;
+      position: absolute;
+      z-index: 2;
+      left: 1rem;
+      top: 0.7rem;
+    }
+  }
+  & .block-1 {
+    margin-bottom: 2rem;
+    & .image {
+      height: 25rem;
+      background-image: url(../images/bolleke/king/trour.png);
+      background-position: center;
+      background-size: cover;
+    }
+  }
+  & .block-2 {
+    margin-bottom: 2rem;
+    & .image {
+      height: 25rem;
+      background-image: url(../images/bolleke/king/workshops.png);
+      background-position: center;
+      background-size: cover;
+    }
+  }
+  & .text {
+    background-color: var(--black);
+    padding: 2rem;
+  }
+  @media (width >= 900px) {
+    & .block-1 {
+      display: flex;
+    }
+    & .block-2 {
+      display: flex;
+      flex-direction: row-reverse;
+    }
+    & .text {
+      flex: 1 0 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    & .image {
+      flex: 4 0 0;
+    }
+  }
+}
+.instagram {
+  max-width: 75rem;
+  margin-inline: auto;
+
+  & header {
+    position: relative;
+    margin-bottom: 2rem;
+    & p {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      font-size: clamp(1rem, 7vw, 5rem);
+    }
+    & h2 {
+      color: hsl(2, 79%, 34%);
+      font-size: clamp(2rem, 16vw, 12rem);
+      line-height: 1;
+    }
+  }
+  & .hand {
+    margin-inline: auto;
+    width: 10vw;
+  }
+  & .instagram-pictures {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+  & .instagram-picture {
+    object-fit: cover;
+    aspect-ratio: 1/1;
+  }
+  @media (width >= 900px) {
+    & .instagram-pictures {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+}

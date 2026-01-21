@@ -110,6 +110,9 @@ fieldset {
   &.black {
     color: var(--black);
   }
+  &.red {
+    color: var(--red);
+  }
   /*-----------------------------------------------------*/
   & b {
     font-weight: 700;
@@ -216,6 +219,10 @@ fieldset {
   &.extra-large {
     font-size: 1.75rem;
     letter-spacing: 0.14156rem;
+  }
+  &.extra-larger {
+    font-size: 1.93125rem;
+    letter-spacing: 0.15625rem;
   }
   /*-----------------------------------------------------*/
   &.center {
@@ -505,6 +512,10 @@ fieldset {
     display: flex;
     justify-content: center;
     align-items: center;
+    &:hover {
+      text-decoration: underline;
+      text-decoration-thickness: 2px;
+    }
     &.underlined {
       text-decoration: underline;
     }
@@ -518,6 +529,10 @@ fieldset {
     display: flex;
     gap: 0.2rem;
     flex: 3 0 0;
+    transition: flex 0.3s ease;
+    &:hover {
+      flex: 2 0 0;
+    }
     & .nav-item {
       background-color: var(--white);
       flex: 1 0 0;
