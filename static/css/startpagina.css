@@ -379,8 +379,6 @@
     position: relative;
     justify-content: center;
   }
-  & .your-event-text {
-  }
   /*-----------------------------------------------------*/
   @container events-container (width >= 700px) {
     & .event-small {
